@@ -1,0 +1,466 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Porsche Next","Arial Narrow","Arial","Heiti SC","SimHei",sans-serif;
+  background-color: #ffffff;
+  color: #ffffff;
+}
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.video-background{
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  background-color: #fff;
+}
+
+.video-background video{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.navbar{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 20; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 3rem;
+  color: white; 
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.logo{
+  font-size: 2rem;
+  letter-spacing: 0.3rem;
+  color: white;
+}
+
+.menu, .user {
+  color: white;
+}
+
+.hero-text{
+  position:absolute;
+  top: 30%;
+  left: 5%;
+  max-width: 600px;
+  margin-left: 60px;
+  color: #FBFCFF;
+}
+
+.hero-text h1{
+  font-family: 'Poppins', sans-serif;
+  font-size: 4.5rem;
+  line-height: 1.3;
+  font-weight: 300;
+  top: 5%;  
+}
+
+.hero-text .btn{
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  color: #F7F8FB;
+  border: 2px solid #fff;
+  font-size: 1rem;
+  background: transparent;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border-radius: 5px;
+}
+.hero-text .btn a{
+  cursor: pointer;
+}
+.hero-text .btn:hover{
+  background-color: #9f9f9f4c;
+}
+
+
+.toggle-btn{
+  position: absolute;
+  bottom: 2rem;
+  right: 2rem;
+  font-size: 1.5rem;
+  padding: 0.5rem 1rem;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  border: 1px solid #fff;
+  cursor: pointer;
+}
+
+.section-2nd {
+  background-color: #ffffff;
+  padding: 76px 197px;
+  color: black;
+
+}
+.image-section-2nd{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+.image-section-2nd img{
+  height: 203px;
+  width: 271px;
+  border-radius: 10px;
+  display: block;
+  
+}
+.image-section-2nd::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none; 
+}
+.image-1:hover{
+  transform: scale(1.02);
+  transition: transform 0.2s ease-in-out;
+}
+.image-2:hover{
+  transform: scale(1.02);
+  transition: transform 0.2s ease-in-out;
+}
+.image-3:hover{
+  transform: scale(1.02);
+  transition: transform 0.2s ease-in-out;
+}
+.text-overlay-1{
+  position: absolute;
+  font-family: "Porsche Next";
+  color: white;
+  font-size: 20px;
+  font-weight: 300;
+  bottom: 10%;
+  left: 5%;
+}
+.text-overlay-2{
+  position: absolute;
+  bottom: 10%;
+  left: 40%;
+  font-family: "Porsche Next";
+  color: white;
+  font-size: 20px;
+  font-weight: 400;
+}
+.text-overlay-3{
+  position: absolute;
+  bottom: 10%;
+  left: 73%;
+  font-family: "Porsche Next";  
+  color: white;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.section-2nd p{
+  font-size: 0.7rem;
+  font-weight: 300;
+  font-family: 'Porsche Next', sans-serif;
+  color: #6B6D70;
+  margin-top: 35px;
+  line-height: 1.5;
+}
+
+.section-3rd {
+  padding: 120px 55px;
+  text-align: center;
+  background-color: #FFFFFF;
+}
+.head h1{
+  font: 60px  'Porsche Next',' Arial Narrow', Arial, 'Heiti SC','SimHei', sans-serif;
+  width: 784px;
+  height: 90px;
+  font-size: 3.3rem;
+  color: black;
+}
+
+.navbar-3rd {
+  position: fixed;
+  width: 100%;
+  padding: 1rem 2rem;
+  background-color: transparent;
+  transition: background-color 0.4s ease;
+  z-index: 1000;
+}
+
+
+.main-image {
+  display: flex; 
+  justify-content: space-between;
+  padding: 10px;
+  max-width: 1122px;
+}
+
+.main-image-1 img,
+.main-image-2 img,
+.main-image-3 img {
+  position: relative;
+  height: 575px;
+  width: 547px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin:10px;
+}
+.img-overlay-1{
+  position: relative;
+  width: 70px;
+  top: -100px;
+  left: 29px; 
+  font-family: "Porsche Next";  
+  color: white;
+  font-size: 15px;
+  font-weight: 100;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(32px);
+  background: hsl(240 4% 85% / 35%);
+  padding: 1px 6px;
+  border-radius: 4px;
+  z-index: 10;
+}
+.content-overlay-1 {
+  position: relative;
+  top: -100px;
+  left: 19px; 
+  color: white;
+  font-size: 1rem;
+  font-weight: 400;
+  font-family: "Porsche Next", sans-serif;
+  text-align: left;
+  padding: 10px;
+  border-radius: 5px;
+  font: normal normal 400 1rem / calc(6px + 2.125ex) 'Porsche Next', 'Arial Narrow', Arial, 'Heiti SC', SimHei, sans-serif;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  text-align: start;
+  letter-spacing: normal;
+  list-style-type: none;
+  white-space: inherit;
+  z-index: 2;
+}
+
+.explore-link {
+  position: relative;
+  z-index: 10; 
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: transform 0.3s ease-in-out;
+  cursor: pointer;
+  top: -150px;
+  left: 200px;
+}
+.main-image-1 .Explore{
+  opacity: 0;
+}
+.main-image-1:hover .Explore{
+  transition: opacity 1s ease-in-out;
+  opacity: 1;
+}
+
+.main-image-1 img {
+  width: 547px;
+  height: 575px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: width 0.3s ease-in-out;
+  position: relative;
+  z-index: 1;
+}
+
+.main-image-1 img:hover {
+  width: 647px;
+}
+
+.gap{
+  margin-top: -100px;
+}
+body{
+  background-color: #fff;
+}
+.Discover{
+  position: relative;
+  font: normal normal 600 clamp(1.6rem, 1.56vw + 1.29rem, 3.16rem) / calc(6px + 2.125ex) Porsche Next, Arial Narrow, Arial, Heiti SC, SimHei, sans-serif;
+  background-color: white;
+  color: #000;
+  left: 555px;
+}
+
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: white;
+}
+
+footer {
+  background-color: #000;
+  padding: 60px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+.footer-container .p{
+  margin-top: 20px;
+  color: #fff;
+}
+
+.footer-container h1 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.footer-btn {
+  margin-top: 20px;
+  height: 55px;
+  width: 300px;
+  background: white;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.footer-btn:hover {
+  background-color: #ddd;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.social-icons a {
+  background: white;
+  color: black;
+  width: 55px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.social-icons a:hover {
+  background-color: #838181;
+}
+
+.footer-links a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 14px;
+  transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #aaa;
+  padding-left: 5px;
+}
+
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #ccc;
+  font-weight: 600;
+}
+
+.footer-bottom a {
+  color: #ccc;
+  text-decoration: underline;
+}
+
+.footer-bottom a:hover {
+  color: white;
+}
+
+.footer-logo {
+  text-align: center;
+  padding: 20px 0 40px;
+}
+
+.footer-logo img {
+  width: 200px;
+  height: 200px;
+  opacity: 0.9;
+}
+
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
